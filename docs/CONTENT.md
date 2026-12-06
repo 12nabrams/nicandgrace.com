@@ -7,7 +7,7 @@ Fill in what you know; leave `[TBD]` for the rest. Claude Code will use this fil
 - Date: Friday, October 22, 2027
 - Venue: Valley Green Inn, Wissahickon Valley Park, Philadelphia, PA
 - Venue address: [TBD]
-- Website domain: graceandnic.com
+- Website domain: nicandgrace.com
 - RSVP deadline: [TBD]
 - RSVP link (Zola): [TBD]
 - Registry link (Zola): [TBD]

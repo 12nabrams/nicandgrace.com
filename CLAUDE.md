@@ -10,7 +10,7 @@ Theme: "The Nest", built around a duck and a goose (Grace's childhood nickname i
 
 ## Stack and rules
 - Plain HTML + one CSS file + minimal vanilla JS. No framework, no build step, no npm dependencies.
-- Everything that is published lives in `site/`. Cloudflare Pages serves that folder as-is.
+- Everything that is published lives in `site/`. GitHub Pages publishes that folder through `.github/workflows/deploy-pages.yml`.
 - All colors and fonts come from the CSS variables at the top of `site/css/styles.css`. Never hard-code a hex value elsewhere.
 - Shared header and footer markup is duplicated in each page. When you change one, change all of them.
 - Mobile first. Every page must work at 375px wide.
@@ -23,4 +23,4 @@ Theme: "The Nest", built around a duck and a goose (Grace's childhood nickname i
 From the project root: `python3 -m http.server 8000 --directory site`, then open http://localhost:8000
 
 ## Deploy
-Cloudflare Pages, connected to the GitHub repo. Build command: none. Output directory: `site`. See README.md.
+GitHub Pages deploys `site/` on every push to `main` using GitHub Actions. See README.md for one-time setup and custom-domain DNS instructions.

@@ -1,6 +1,6 @@
 # Grace & Nic: wedding website
 
-A free, static wedding site hosted on Cloudflare Pages, built with Claude Code.
+A free, static wedding site hosted on GitHub Pages.
 
 ```
 grace-nic-wedding/
@@ -10,7 +10,7 @@ grace-nic-wedding/
 │   ├── DESIGN.md        ← colors, fonts, artwork, rules
 │   └── CONTENT.md       ← YOUR words: fill this in
 ├── design-reference/    ← banner, monogram, palette card (not published)
-└── site/                ← everything Cloudflare publishes
+└── site/                ← everything GitHub Pages publishes
     ├── index.html       ← homepage
     ├── story.html       ← Our Story
     ├── schedule.html    ← wedding day schedule
@@ -42,18 +42,21 @@ URLs to the RSVP and Registry links.
 To change the type pairing, update `--font-heading` and `--font-body` in
 `site/css/styles.css` using the options in `docs/DESIGN.md`.
 
-## 4. Put it on GitHub
-Create a private GitHub repo and push this folder (Claude Code can do this for you: "initialize git, commit, and push to a new private GitHub repo called grace-nic-wedding").
+## 4. GitHub repository
+The repository is `12nabrams/nicandgrace.com`. The source can remain private if the GitHub account plan supports Pages for private repositories; the published site itself is public.
 
-## 5. Deploy on Cloudflare Pages (free)
-1. Cloudflare dashboard › Workers & Pages › Create › Pages › Connect to Git, and pick the repo.
-2. Framework preset: **None**. Build command: **leave empty**. Build output directory: **`site`**.
-3. Deploy. You get a `*.pages.dev` address right away.
-4. Custom domain: in the Pages project, open **Custom domains** and add `graceandnic.com`. Follow Cloudflare's prompts to finish connecting the domain.
+## 5. Deploy on GitHub Pages
+1. In the repository, open **Settings › Pages** and set **Source** to **GitHub Actions**.
+2. Push to `main`. The workflow in `.github/workflows/deploy-pages.yml` publishes `site/` with no build step.
+3. The first deployment appears in the repository's **Actions** tab. The default URL is `https://12nabrams.github.io/nicandgrace.com/`.
 
-Every push to GitHub redeploys the site automatically, and each branch gets its own preview link, so you can try changes before they go live.
+Every push to `main` redeploys the site. If GitHub does not allow Pages from this private repository, check the account plan before changing repository visibility; published Pages are public.
+
+## 6. Custom domain
+To use `graceandnic.com`, add it under **Settings › Pages › Custom domain** and configure the DNS records GitHub shows at GoDaddy. For a custom domain deployed by Actions, include a `CNAME` file containing `graceandnic.com` in the published `site/` folder. Enable **Enforce HTTPS** after DNS verification succeeds.
 
 ## Notes
 - RSVP and Registry link out to Zola. Nothing on this site collects guest data.
 - The site is set to `noindex`, so it stays out of Google. Share the link directly.
+- `site/_headers` is not read by GitHub Pages; the site's HTML metadata still sets `noindex`.
 - To change colors or fonts, edit only the variables at the top of `site/css/styles.css`.

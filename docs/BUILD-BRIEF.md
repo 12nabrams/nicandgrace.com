@@ -7,7 +7,7 @@ A fast, beautiful, mobile-first wedding site that guests open from a save-the-da
 - `site/index.html`: homepage starter with hero, event cards, story teaser, RSVP band and footer.
 - `site/css/styles.css`: design tokens and base components.
 - `site/images/`: artwork, favicon, link-preview image.
-- `site/_headers`: security headers for Cloudflare Pages. `site/404.html`.
+- `site/_headers`: optional security headers for hosts that support this file; GitHub Pages ignores it. `site/404.html`.
 
 ## Pages to build
 Each page shares the header (nav) and footer from `index.html`.

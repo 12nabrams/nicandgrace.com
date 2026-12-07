@@ -53,7 +53,7 @@ The repository is `12nabrams/nicandgrace.com`. The source can remain private if 
 Every push to `main` redeploys the site. If GitHub does not allow Pages from this private repository, check the account plan before changing repository visibility; published Pages are public.
 
 ## 6. Custom domain
-To use `nicandgrace.com`, add it under **Settings › Pages › Custom domain** and configure the DNS records GitHub shows at GoDaddy. GitHub Actions does not require a `CNAME` file in the published folder. Enable **Enforce HTTPS** after DNS verification succeeds.
+To use `graceandnic.com`, add it under **Settings › Pages › Custom domain** and configure the DNS records GitHub shows at GoDaddy. GitHub Actions does not require a `CNAME` file in the published folder. Enable **Enforce HTTPS** after DNS verification succeeds.
 
 ## Notes
 - RSVP and Registry link out to Zola. Nothing on this site collects guest data.

@@ -100,6 +100,12 @@ p { margin: 0 0 1em; }
 
 .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; align-items: center; }
 .photo-placeholder { width: 100%; max-width: 420px; justify-self: center; aspect-ratio: 4 / 5; border-radius: 200px 200px var(--radius) var(--radius); background: var(--duck-egg); display: grid; place-items: center; color: var(--ink); font-size: 15px; letter-spacing: 0.06em; }
+.story-photo { width: 100%; border-radius: var(--radius); object-fit: cover; }
+.story-photo-tall { aspect-ratio: 2 / 3; }
+.story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.story-grid article { min-width: 0; }
+.story-note { max-width: 760px; margin-inline: auto; }
+.venue-drawing { width: 100%; max-width: 900px; margin-inline: auto; }
 
 /* Interior pages */
 .page-hero { background: var(--duck-egg); text-align: center; padding-block: clamp(48px, 7vw, 80px); }
@@ -130,6 +136,7 @@ p { margin: 0 0 1em; }
   .photo-grid { grid-template-columns: 1fr; }
   .photo-grid .photo-placeholder { aspect-ratio: 4 / 3; }
   .timeline .card { grid-template-columns: 1fr; gap: 8px; }
+  .story-grid { grid-template-columns: 1fr; }
 }
 
 /* RSVP band */
